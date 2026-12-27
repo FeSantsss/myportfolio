@@ -24,6 +24,24 @@
   "workcases": [
     {
       "id": 1,
+      "imageSrc": "/images/projects/cristiano-dantas.webp",
+      "data": "2026/out - atual",
+      "title": "Cristiano Dantas Advocacia",
+      "description": "Website e blog para a Cristiano Dantas Advocacia, escritório de Direito Público com unidades em Custódia e no Recife, Brasil. Cada uma das três áreas de atuação tem a sua própria página, em linguagem simples, a par das palestras, das notícias na imprensa e da equipa. Os artigos são escritos num painel de administração que desenvolvi para o escritório: início de sessão com Google limitado a contas autorizadas, editor de texto que guarda os rascunhos automaticamente e imagens recodificadas antes de serem armazenadas. A base de dados é protegida por row-level security, cada página tem os seus próprios metadados e dados estruturados, e cada artigo recebe uma imagem de partilha feita a partir da capa.",
+      "stack": [
+        "Next.js",
+        "TypeScript",
+        "Supabase",
+        "Tailwind CSS",
+        "PostgreSQL",
+        "Tiptap",
+        "GSAP",
+        "Vercel"
+      ],
+      "url": "https://cristianodantas.com.br"
+    },
+    {
+      "id": 2,
       "imageSrc": "https://pub-29c79b56b9f44c2a80b005bc022bef94.r2.dev/portfolio-cover-phone.png",
       "data": "2026/set - 2026/out",
       "title": "Bot de Subscrições para Telegram",
@@ -43,7 +61,7 @@
       "url": "https://www.behance.net/gallery/257003967/Telegram-Subscription-Bot-Java-Spring-Boot"
     },
     {
-      "id": 2,
+      "id": 3,
       "imageSrc": "https://pub-29c79b56b9f44c2a80b005bc022bef94.r2.dev/felipysantos/Screenshot%20from%202026-06-26%2022-45-14.png",
       "data": "2025/nov - atual",
       "title": "saintsfilms",
