@@ -24,6 +24,24 @@
   "workcases": [
     {
       "id": 1,
+      "imageSrc": "/images/projects/cristiano-dantas.webp",
+      "data": "2026/oct - actualidad",
+      "title": "Cristiano Dantas Advocacia",
+      "description": "Sitio web y blog para Cristiano Dantas Advocacia, un despacho de Derecho Público con oficinas en Custódia y Recife, Brasil. Cada una de las tres áreas de práctica tiene su propia página, en un lenguaje sencillo, junto con las ponencias, las apariciones en prensa y el equipo. Los artículos se escriben en un panel de administración que desarrollé para el despacho: inicio de sesión con Google limitado a cuentas autorizadas, editor de texto que guarda los borradores automáticamente e imágenes recodificadas antes de almacenarse. La base de datos está protegida con row-level security, cada página tiene sus propios metadatos y datos estructurados, y cada artículo recibe una imagen para compartir hecha a partir de su portada.",
+      "stack": [
+        "Next.js",
+        "TypeScript",
+        "Supabase",
+        "Tailwind CSS",
+        "PostgreSQL",
+        "Tiptap",
+        "GSAP",
+        "Vercel"
+      ],
+      "url": "https://www.behance.net/gallery/260521933/Cristiano-Dantas-Advocacia-Website-Blog"
+    },
+    {
+      "id": 2,
       "imageSrc": "https://pub-29c79b56b9f44c2a80b005bc022bef94.r2.dev/portfolio-cover-phone.png",
       "data": "2026/sep - 2026/oct",
       "title": "Bot de Suscripciones para Telegram",
@@ -43,7 +61,7 @@
       "url": "https://www.behance.net/gallery/257003967/Telegram-Subscription-Bot-Java-Spring-Boot"
     },
     {
-      "id": 2,
+      "id": 3,
       "imageSrc": "https://pub-29c79b56b9f44c2a80b005bc022bef94.r2.dev/felipysantos/Screenshot%20from%202026-06-26%2022-45-14.png",
       "data": "2025/nov - actualidad",
       "title": "saintsfilms",
@@ -82,7 +100,7 @@
         "image": "/images/he4rt-logo.svg",
         "name": "He4rt Devs",
         "role": "Colaborador Open Source",
-        "date": "2026 - Actualidad"
+        "date": "2026 - 2026/nov"
       }
     ],
     "cv": {

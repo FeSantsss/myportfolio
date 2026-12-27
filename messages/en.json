@@ -24,6 +24,24 @@
   "workcases": [
     {
       "id": 1,
+      "imageSrc": "/images/projects/cristiano-dantas.webp",
+      "data": "2026/oct - now",
+      "title": "Cristiano Dantas Advocacia",
+      "description": "Website and blog for Cristiano Dantas Advocacia, a public law firm with offices in Custódia and Recife, Brazil. Each of the three practice areas has its own page in plain language, alongside talks, press coverage and the team. Articles are written in an admin panel I built for the firm: Google sign-in limited to approved accounts, a rich-text editor that saves drafts automatically, and uploaded images re-encoded before storage. Row-level security protects the database, every page ships with its own metadata and structured data, and each article gets a share image made from its cover.",
+      "stack": [
+        "Next.js",
+        "TypeScript",
+        "Supabase",
+        "Tailwind CSS",
+        "PostgreSQL",
+        "Tiptap",
+        "GSAP",
+        "Vercel"
+      ],
+      "url": "https://www.behance.net/gallery/260521933/Cristiano-Dantas-Advocacia-Website-Blog"
+    },
+    {
+      "id": 2,
       "imageSrc": "https://pub-29c79b56b9f44c2a80b005bc022bef94.r2.dev/portfolio-cover-phone.png",
       "data": "2026/sep - 2026/oct",
       "title": "Telegram Subscription Bot",
@@ -43,7 +61,7 @@
       "url": "https://www.behance.net/gallery/257003967/Telegram-Subscription-Bot-Java-Spring-Boot"
     },
     {
-      "id": 2,
+      "id": 3,
       "imageSrc": "https://pub-29c79b56b9f44c2a80b005bc022bef94.r2.dev/felipysantos/Screenshot%20from%202026-06-26%2022-45-14.png",
       "data": "2025/nov - now",
       "title": "saintsfilms",
@@ -82,7 +100,7 @@
         "image": "/images/he4rt-logo.svg",
         "name": "He4rt Devs",
         "role": "Open Source Contributor",
-        "date": "2026 - Now"
+        "date": "2026 - 2026/nov"
       }
     ],
     "cv": {
